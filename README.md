@@ -18,195 +18,223 @@
   </a>
 </p>
 
----
 
-<p align="center">
-Estudante de Engenharia de Software e desenvolvedora com foco em Inteligência Artificial e automação. Atuo no ciclo completo de uma solução: da experimentação de modelos e processamento de dados à construção de microsserviços, mensageria e automações web.
-
-**Atualmente:** desenvolvendo APIs em Python/FastAPI e explorando aplicações de IA em otimização e automação.
-</p>
 
 ---
 
-##  → Tech Stack
+## → Sobre mim
 
-<div align="center">
-  <table align="center" cellspacing="10" cellpadding="10">
-    <!-- Linguagens & Frontend -->
-    <tr>
-      <td align="center" width="16%">
-        <img src="https://cdn.simpleicons.org/python/CBD5E1" width="40" height="40" alt="Python"/><br/>Python
-      </td>
-      <td align="center" width="16%">
-        <img src="https://cdn.simpleicons.org/typescript/CBD5E1" width="40" height="40" alt="TypeScript"/><br/>TypeScript
-      </td>
-      <td align="center" width="16%">
-        <img src="https://cdn.simpleicons.org/react/CBD5E1" width="40" height="40" alt="React"/><br/>React
-      </td>
-      <td align="center" width="16%">
-        <img src="https://cdn.simpleicons.org/nextdotjs/CBD5E1" width="40" height="40" alt="Next.js"/><br/>Next.js
-      </td>
-      <td align="center" width="16%">
-        <img src="https://cdn.simpleicons.org/tailwindcss/CBD5E1" width="40" height="40" alt="Tailwind"/><br/>Tailwind
-      </td>
-      <td align="center" width="16%">
-        <img src="https://cdn.simpleicons.org/nodedotjs/CBD5E1" width="40" height="40" alt="Node.js"/><br/>Node.js
-      </td>
-    </tr>
-    <!-- Backend & Bancos de Dados -->
-    <tr>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/fastapi/CBD5E1" width="40" height="40" alt="FastAPI"/><br/>FastAPI
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/express/CBD5E1" width="40" height="40" alt="Express"/><br/>Express
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/postgresql/CBD5E1" width="40" height="40" alt="PostgreSQL"/><br/>PostgreSQL
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/mongodb/CBD5E1" width="40" height="40" alt="MongoDB"/><br/>MongoDB
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/redis/CBD5E1" width="40" height="40" alt="Redis"/><br/>Redis
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/rabbitmq/CBD5E1" width="40" height="40" alt="RabbitMQ"/><br/>RabbitMQ
-      </td>
-    </tr>
-    <!-- Dados & IA -->
-    <tr>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/pytorch/CBD5E1" width="40" height="40" alt="PyTorch"/><br/>PyTorch
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/tensorflow/CBD5E1" width="40" height="40" alt="TensorFlow"/><br/>TensorFlow
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/scikitlearn/CBD5E1" width="40" height="40" alt="Scikit-Learn"/><br/>Scikit-Learn
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/huggingface/CBD5E1" width="40" height="40" alt="Hugging Face"/><br/>Hugging Face
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/pandas/CBD5E1" width="40" height="40" alt="Pandas"/><br/>Pandas
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/numpy/CBD5E1" width="40" height="40" alt="NumPy"/><br/>NumPy
-      </td>
-    </tr>
-    <!-- Ferramentas, Infra & DevOps -->
-    <tr>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/jupyter/CBD5E1" width="40" height="40" alt="Jupyter"/><br/>Jupyter
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/googlecolab/CBD5E1" width="40" height="40" alt="Google Colab"/><br/>Google Colab
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/celery/CBD5E1" width="40" height="40" alt="Celery"/><br/>Celery
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/docker/CBD5E1" width="40" height="40" alt="Docker"/><br/>Docker
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/git/CBD5E1" width="40" height="40" alt="Git"/><br/>Git
-      </td>
-      <td align="center">
-        <img src="https://cdn.simpleicons.org/githubactions/CBD5E1" width="40" height="40" alt="GitHub Actions"/><br/>GitHub Actions
-      </td>
-    </tr>
-  </table>
-</div>
+Estudante de Engenharia de Software na Católica SC, em Joinville, com foco em **Inteligência Artificial e automação**. Trabalho no ciclo completo de uma solução: dados e modelos, APIs e mensageria, interface, testes e deploy.
 
-<br/>
+- **IA aplicada:** RAG, modelos preditivos e integração de LLMs, sempre com métricas para comparar alternativas
+- **Back-end:** APIs em Python/FastAPI e Node.js, filas, workers e bancos relacionais
+- **Automação:** RPA e geração de documentos para reduzir trabalho manual
 
-##  → Projetos em Destaque
+## → Projetos em Destaque
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/MarieleV/PlataformaCobranca">Plataforma de Cobrança</a></h3>
+      <p>SaaS B2B de cobrança automatizada (TCC, em parceria com a Consulth). Importa carteiras, aplica uma régua configurável e dispara por e-mail, SMS e WhatsApp. <b>789 testes no back-end, ~97% de cobertura</b> e deploy contínuo na AWS.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Celery-334155?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
+        <img src="https://img.shields.io/badge/RabbitMQ-334155?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+        <img src="https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
+      <p><a href="https://github.com/MarieleV/PlataformaCobranca">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/MarieleV/Notificacao-CAJ">Notificação CAJ</a></h3>
-      <p>Plataforma full-stack em produção para a Companhia Águas de Joinville: cálculo de faturamento, geração de documentos oficiais e redação de notificações com IA (Gemini).</p>
+      <p>Plataforma full-stack para a Companhia Águas de Joinville: apuração de diferenças de faturamento, geração de documentos oficiais e redação de notificações com apoio de IA.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white" alt="React" />
         <img src="https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/Gemini-334155?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
       </p>
-      <p><a href="https://notificacao-caj-7ncb.vercel.app">Demo online</a> · <a href="https://github.com/MarieleV/Notificacao-CAJ">Código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MarieleV/PlataformaCobranca">Plataforma de Cobrança</a></h3>
-      <p>SaaS B2B de cobrança automatizada (TCC): importação em lote, validação de dados, réguas de cobrança e disparo multicanal com arquitetura orientada a mensageria.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/RabbitMQ-334155?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-        <img src="https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      </p>
+      <p><a href="https://notificacao-caj-7ncb.vercel.app">Demo (requer login)</a> · <a href="https://github.com/MarieleV/Notificacao-CAJ">Código</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/MarieleV/fastapi-data-ingestion">API de Ingestão de Dados</a></h3>
-      <p>Pipeline de mini-ETL: recebe planilhas CSV/XLSX, limpa com Pandas, valida CPF/CNPJ com Pydantic e evita duplicidade em SQLite, retornando erros linha a linha.</p>
+      <h3><a href="https://github.com/MarieleV/rag-avancado-hf">RAG Avançado em Português</a></h3>
+      <p>Compara busca densa, BM25, busca híbrida, reranking e HyDE com modelos abertos, em 50 perguntas com gabarito. O reranking elevou o <b>MRR@10 de 0,444 para 0,634</b> sobre a busca híbrida.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-        <img src="https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/PyTorch-334155?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/Hugging%20Face-334155?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
+        <img src="https://img.shields.io/badge/FAISS-334155?style=flat-square" alt="FAISS" />
+        <img src="https://img.shields.io/badge/Gradio-334155?style=flat-square&logo=gradio&logoColor=white" alt="Gradio" />
       </p>
+      <p><a href="https://huggingface.co/datasets/mariele-vieira/rag-nanonq-pt-index">Índice no Hugging Face</a> · <a href="https://github.com/MarieleV/rag-avancado-hf">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/MarieleV/CRISP-DM">Satisfação em Aeroportos (CRISP-DM)</a></h3>
-      <p>Segmentação de passageiros com K-Means sobre ~25 mil respostas de dados abertos do governo, seguindo o ciclo CRISP-DM até recomendações de negócio.</p>
+      <h3><a href="https://github.com/MarieleV/risco-credito-lakehouse">Risco de Crédito</a></h3>
+      <p>Previsão de inadimplência do CSV bruto à aplicação web: lakehouse em camadas bronze, prata e ouro, prevenção de vazamento de dados e validação temporal (<b>ROC-AUC 0,722</b>).</p>
       <p>
         <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
         <img src="https://img.shields.io/badge/scikit--learn-334155?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-        <img src="https://img.shields.io/badge/Jupyter-334155?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+        <img src="https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/Parquet-334155?style=flat-square&logo=apacheparquet&logoColor=white" alt="Parquet" />
+        <img src="https://img.shields.io/badge/Streamlit-334155?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
       </p>
+      <p><a href="https://github.com/MarieleV/risco-credito-lakehouse">Código</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MarieleV/scikit-learn-inference-service">Serviço de Inferência de ML</a></h3>
-      <p>Microsserviço que separa treino e inferência: modelo semi-supervisionado treinado em script isolado, serializado com joblib e servido via FastAPI.</p>
+      <p>API que detecta anomalias de consumo de água (dados sintéticos), com treino separado da inferência, modelo versionado, validação de contrato e 23 testes automatizados.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/scikit--learn-334155?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
       </p>
+      <p><a href="https://github.com/MarieleV/scikit-learn-inference-service">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/MarieleV/Sistema-PontoRH">Sistema de Ponto RH</a></h3>
-      <p>Projeto extensionista para a CONSULTH: documentação completa (requisitos, arquitetura, protótipos no Figma, backlog) e front-end em React.</p>
+      <h3><a href="https://github.com/MarieleV/Rob-Sansys">RPA: Extrator Sansys</a></h3>
+      <p>Robô com interface gráfica e agendamento que extrai relatórios de um sistema web legado, limpa os dados e remove colunas sensíveis (LGPD).</p>
       <p>
-        <img src="https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white" alt="React" />
-        <img src="https://img.shields.io/badge/Tailwind-334155?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-        <img src="https://img.shields.io/badge/Front--end%20%2B%20Docs-64748B?style=flat-square" alt="Front-end e documentação" />
+        <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Playwright-334155?style=flat-square" alt="Playwright" />
+        <img src="https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/Tkinter-334155?style=flat-square" alt="Tkinter" />
       </p>
+      <p><a href="https://github.com/MarieleV/Rob-Sansys">Código</a></p>
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>Mais projetos</b></summary>
+<br/>
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [CRISP-DM](https://github.com/MarieleV/CRISP-DM) | Segmentação de passageiros de aeroportos com K-Means | Python, scikit-learn |
+| [API de Ingestão de Dados](https://github.com/MarieleV/fastapi-data-ingestion) | Mini-ETL de planilhas com validação de CPF/CNPJ | FastAPI, Pandas, SQLite |
+| [Leilão de Entregas](https://github.com/MarieleV/IAentregas) | Otimização de rotas: A* comparado a algoritmo genético | Python, Pygame |
+| [Busca em Strings](https://github.com/MarieleV/BuscaStrings) | Comparação de algoritmos com observabilidade | Flask, OpenTelemetry |
+| [Sistema de Ponto RH](https://github.com/MarieleV/Sistema-PontoRH) | Projeto extensionista: documentação e front-end | React, Tailwind |
+| [Análise de Hidrômetros](https://github.com/MarieleV/AnaliseLinR) | Integração e análise estatística de dados | R, tidyverse |
+| [Teto Retrátil Inteligente](https://github.com/MarieleV/TetoRetratil-Inteligente) | Automação residencial para proteger o varal da chuva | ESP32, C++ |
+
+</details>
 
 <p align="center">
   <a href="https://github.com/MarieleV?tab=repositories">Ver todos os repositórios →</a>
 </p>
 
-##  → GitHub Analytics
+## → Tech Stack
 
 <div align="center">
-  <img src="https://github-readme-stats-mariele.vercel.app/api?username=MarieleV&show_icons=true&hide_border=true&bg_color=0D1117&title_color=94A3B8&icon_color=64748B&text_color=CBD5E1" alt="GitHub Stats" height="165"/>
-  <img src=https://github-readme-stats-mariele.vercel.app/api/top-langs/?username=MarieleV&layout=compact&hide_border=true&bg_color=0D1117&title_color=94A3B8&text_color=CBD5E1" alt="Top Languages" height="165"/>
+  <table align="center">
+    <tr><th colspan="8">IA e Dados</th></tr>
+    <tr>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/python/64748B" width="36" height="36" alt="Python"/><br/><sub>Python</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/pytorch/64748B" width="36" height="36" alt="PyTorch"/><br/><sub>PyTorch</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/huggingface/64748B" width="36" height="36" alt="Hugging Face"/><br/><sub>Hugging Face</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/scikitlearn/64748B" width="36" height="36" alt="scikit-learn"/><br/><sub>scikit-learn</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/pandas/64748B" width="36" height="36" alt="Pandas"/><br/><sub>Pandas</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/numpy/64748B" width="36" height="36" alt="NumPy"/><br/><sub>NumPy</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/googlegemini/64748B" width="36" height="36" alt="Gemini API"/><br/><sub>Gemini API</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/streamlit/64748B" width="36" height="36" alt="Streamlit"/><br/><sub>Streamlit</sub>
+      </td>
+    </tr>
+    <tr><th colspan="8">Back-end e Mensageria</th></tr>
+    <tr>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/fastapi/64748B" width="36" height="36" alt="FastAPI"/><br/><sub>FastAPI</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/sqlalchemy/64748B" width="36" height="36" alt="SQLAlchemy"/><br/><sub>SQLAlchemy</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/nodedotjs/64748B" width="36" height="36" alt="Node.js"/><br/><sub>Node.js</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/express/64748B" width="36" height="36" alt="Express"/><br/><sub>Express</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/postgresql/64748B" width="36" height="36" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/redis/64748B" width="36" height="36" alt="Redis"/><br/><sub>Redis</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/rabbitmq/64748B" width="36" height="36" alt="RabbitMQ"/><br/><sub>RabbitMQ</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/celery/64748B" width="36" height="36" alt="Celery"/><br/><sub>Celery</sub>
+      </td>
+    </tr>
+    <tr><th colspan="8">Front-end, Infra e Qualidade</th></tr>
+    <tr>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/typescript/64748B" width="36" height="36" alt="TypeScript"/><br/><sub>TypeScript</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/react/64748B" width="36" height="36" alt="React"/><br/><sub>React</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/tailwindcss/64748B" width="36" height="36" alt="Tailwind"/><br/><sub>Tailwind</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/vite/64748B" width="36" height="36" alt="Vite"/><br/><sub>Vite</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/docker/64748B" width="36" height="36" alt="Docker"/><br/><sub>Docker</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/githubactions/64748B" width="36" height="36" alt="GitHub Actions"/><br/><sub>GitHub Actions</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/pytest/64748B" width="36" height="36" alt="Pytest"/><br/><sub>Pytest</sub>
+      </td>
+      <td align="center" width="12%">
+        <img src="https://cdn.simpleicons.org/git/64748B" width="36" height="36" alt="Git"/><br/><sub>Git</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<p align="center"><sub>Também uso: AWS (EC2 e RDS), FAISS, Playwright, Vitest, SQLite, Jupyter, Google Colab, R e C++.</sub></p>
+
+## → GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats-mariele.vercel.app/api?username=MarieleV&show_icons=true&icon_color=64748B&hide_border=true&bg_color=00000000&title_color=64748B&text_color=64748B" alt="Estatísticas do GitHub" height="165"/>
+  <img src="https://github-readme-stats-mariele.vercel.app/api/top-langs/?username=MarieleV&layout=compact&hide_border=true&bg_color=00000000&title_color=64748B&text_color=64748B" alt="Linguagens mais usadas" height="165"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=MarieleV&theme=dark&background=0D1117&border=0D1117&ring=94A3B8&fire=94A3B8&currStreakNum=CBD5E1&sideNums=CBD5E1&currStreakLabel=64748B&sideLabels=64748B&dates=64748B&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=MarieleV&theme=dark&background=00000000&border=00000000&ring=94A3B8&fire=94A3B8&currStreakNum=64748B&sideNums=64748B&currStreakLabel=64748B&sideLabels=64748B&dates=64748B&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <br/>
